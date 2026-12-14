@@ -1,0 +1,37 @@
+{
+  "region": "ap-guangzhou",
+  "zone": "ap-guangzhou-6",
+  "image_id": "img-6n21msk1",
+  "discount": 1,
+  "items": [
+    {
+      "env": "生产",
+      "purpose": "Web服务器",
+      "instance_type": "SA5.4XLARGE32",
+      "system_disk": {"type": "CLOUD_PREMIUM", "size": 100},
+      "data_disks": [{"type": "CLOUD_PREMIUM", "size": 100}],
+      "bandwidth_mbps": 1,
+      "count": 2,
+      "note": "16核32G，系统盘+数据盘均为高性能云硬盘"
+    },
+    {
+      "env": "生产",
+      "purpose": "数据库",
+      "instance_type": "SA5.8XLARGE64",
+      "system_disk": {"type": "CLOUD_PREMIUM", "size": 100},
+      "data_disks": [{"type": "CLOUD_PREMIUM", "size": 100}],
+      "bandwidth_mbps": 0,
+      "note": "32核64G，无公网带宽，磁盘为高性能云硬盘"
+    },
+    {
+      "env": "测试",
+      "purpose": "应用节点(近似)",
+      "instance_type": "SA5.2XLARGE16",
+      "system_disk": {"type": "CLOUD_PREMIUM", "size": 100},
+      "data_disks": [{"type": "CLOUD_PREMIUM", "size": 100}],
+      "bandwidth_mbps": 1,
+      "count": 3,
+      "note": "原6核12G非SA5标准规格，按8核16G近似"
+    }
+  ]
+}
